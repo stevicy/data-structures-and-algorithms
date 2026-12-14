@@ -1,0 +1,9 @@
+# Java compiled files
+*.class
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# VS Code temporary files
+.vscode/
